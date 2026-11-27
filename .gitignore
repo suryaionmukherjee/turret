@@ -1,0 +1,10 @@
+build/
+*.so
+*.o
+*.a
+
+__pycode__/
+*.py[cod]
+.venv/
+.vscode/
+.DS_Store
